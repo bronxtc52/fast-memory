@@ -1,0 +1,30 @@
+{
+  "focus-01": {
+    "id": "focus-01",
+    "title": "Deep Focus Timer",
+    "tags": ["productivity", "focus"],
+    "blurb": "A pomodoro-style timer with distraction blocking.",
+    "caveats": ["not a medical device; make no health claims"]
+  },
+  "sleep-01": {
+    "id": "sleep-01",
+    "title": "Wind-Down Routine Guide",
+    "tags": ["sleep", "wellbeing"],
+    "blurb": "A short evening checklist to improve sleep onset.",
+    "caveats": ["general guidance, not a substitute for professional advice"]
+  },
+  "move-01": {
+    "id": "move-01",
+    "title": "Desk Mobility Set",
+    "tags": ["movement", "posture"],
+    "blurb": "Five two-minute stretches for people who sit all day.",
+    "caveats": ["stop if you feel pain"]
+  },
+  "hydrate-01": {
+    "id": "hydrate-01",
+    "title": "Hydration Nudger",
+    "tags": ["hydration", "habit"],
+    "blurb": "Gentle reminders to drink water across the workday.",
+    "caveats": []
+  }
+}
